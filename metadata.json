@@ -1,0 +1,5 @@
+{
+  "name": "MacroRebalance AI",
+  "description": "경기선행지수(LEI) 및 장단기 금리차 기반 포트폴리오 리밸런싱 알림 및 고객 상담 스크립트 생성 시스템",
+  "requestFramePermissions": []
+}
